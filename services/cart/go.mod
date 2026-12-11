@@ -1,3 +1,3 @@
-module github.com/dima-vasilenko/ecommerce-marketpalce/sevices/cart
+module github.com/dima-vasilenko/ecommerce-marketplace/services/cart
 
 go 1.27.1
